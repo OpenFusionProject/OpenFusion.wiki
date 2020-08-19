@@ -5,7 +5,7 @@ OpenFusion is currently built using a `Makefile`. On most Linux distributions an
 Here's what you should do if you don't know how to get everything working yourself. Please make sure you read the entire guide.
 
 1. Grab the latest version of MSYS2 available on the [MSYS2 website](https://www.msys2.org/#installation). The installation will take a while - just let it do its work.
-2. Open up a MSYS2 shell using the "MSYS2 MinGW 64-bit" shortcut.
+2. **Open up a MSYS2 shell using the "MSYS2 MinGW 64-bit" shortcut.**
 3. Update MSYS2 using the command `pacman -Syu`. Type `y` and press enter to confirm the installation.
 It'll probably ask you to close the shell. If your shell closes, reopen it using the same shortcut.
 4. Now that your install of MSYS2 is up to date, you can install `mingw-w64` and its distribution of GCC.
