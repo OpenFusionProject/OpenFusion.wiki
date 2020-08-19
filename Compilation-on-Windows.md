@@ -16,6 +16,7 @@ After that, you'll be asked to confirm the installation. Again, type `y` and pre
 **Note:** To access your Windows drive, `cd` to `/(drive letter name)`. For example, my drive is at `C:\` and the source files are on my desktop, so I'll do `cd /c/Users/Raymonf/Desktop/OpenFusion`. Notice that the paths follow Unix naming conventions, so a forward slash is used instead of a backwards slash.
 6. Create a folder called `bin` for your binaries: the command `mkdir bin` should do. If you miss this step, you'll have a linker error.
 7. Run the command `make windows` to build the `windows` target.
+8. If there are no errors (warnings are fine), your compiled binary should be in the `bin` folder you made.
 
 ## Doing Git the right way
 
