@@ -12,9 +12,9 @@ It'll probably ask you to close the shell. If your shell closes, reopen it using
 Run the command `pacman -S base-devel mingw-w64-x86_64-gcc`. 
 The defaults are somewhat heavy, but the safest bet. Press enter to accept the all of the packages  `pacman` has found.
 After that, you'll be asked to confirm the installation. Again, type `y` and press enter. The installation will take a while.
-5. Create a folder called `bin` for your binaries: the command `mkdir bin` should do. If you miss this step, you'll have a linker error.
-6. `cd` to your OpenFusion source directory.
+5. `cd` to your OpenFusion source directory.
 **Note:** To access your Windows drive, `cd` to `/(drive letter name)`. For example, my drive is at `C:\` and the source files are on my desktop, so I'll do `cd /c/Users/Raymonf/Desktop/OpenFusion`. Notice that the paths follow Unix naming conventions, so a forward slash is used instead of a backwards slash.
+6. Create a folder called `bin` for your binaries: the command `mkdir bin` should do. If you miss this step, you'll have a linker error.
 7. Run the command `make windows` to build the `windows` target.
 
 ## Doing Git the right way
