@@ -12,7 +12,7 @@ It'll probably ask you to close the shell. If your shell closes, reopen it using
 Run the command `pacman -S base-devel mingw-w64-x86_64-gcc`. 
 The defaults are somewhat heavy, but the safest bet. Press enter to accept the all of the packages  `pacman` has found.
 After that, you'll be asked to confirm the installation. Again, type `y` and press enter. The installation will take a while.
-5. `cd` to your OpenFusion source directory.
+5. `cd` to your OpenFusion source folder.
 **Note:** To access your Windows drive, `cd` to `/(drive letter name)`. For example, my drive is at `C:\` and the source files are on my desktop, so I'll do `cd /c/Users/Raymonf/Desktop/OpenFusion`. Notice that the paths follow Unix naming conventions, so a forward slash is used instead of a backwards slash.
 6. Create a folder called `bin` for your binaries: the command `mkdir bin` should do. If you miss this step, you'll have a linker error.
 7. Run the command `make windows` to build the `windows` target.
@@ -28,9 +28,9 @@ You can use Git for Windows if you'd like. Simply skip to step 3 on a "Git Bash"
 
 1. In your MSYS2 shell, run `pacman -S git`. It'll ask you to confirm the installation by typing `y` and hitting enter.
 2. After Git is done installing, you should be able to run the command `git` and have it give you a long list of commands you can run. Confirm that it works.
-3. `cd` to the directory you want to clone the project to. Git will clone the repository to a new folder, so just `cd` to where you want that folder to be made.
+3. `cd` to the folder you want to clone the project to. Git will clone the repository to a new folder, so just `cd` to where you want that folder to be made.
 For example, if I'm at my desktop, a new folder called `OpenFusion` will be created with the source files in it.
 4. Clone the repository. Use the command `git clone https://github.com/OpenFusionProject/OpenFusion.git` to clone the repository, or the proper URL to the repository you'd like to clone.
-5. `cd` to the `OpenFusion` directory: `cd OpenFusion`.
+5. `cd` to the `OpenFusion` folder: `cd OpenFusion`.
 
 At this point, you should have a properly initialized Git repository. You can run `git pull` to grab any of the latest changes and then compile the latest changes using `make windows` at any time.
