@@ -1,6 +1,6 @@
 ## The basic thing
 
-OpenFusion is currently built using a `Makefile`. On most Linux distributions and other Unix/Unix-like operating systems, the system will either include the `make` command or make it easy to install build tools which include the `make` command. As Windows doesn't come with these tools, we'll be using MSYS2 to build.
+OpenFusion includes a Makefile for easy compilation. On most Linux distributions and other Unix/Unix-like operating systems, the system will either include the `make` command or make it easy to install build tools which include the `make` command. As Windows doesn't come with these tools, we'll be using MSYS2 to build.
 
 Here's what you should do if you don't know how to get everything working yourself. Please make sure you read the entire guide.
 
