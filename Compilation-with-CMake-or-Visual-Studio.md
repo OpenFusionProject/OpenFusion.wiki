@@ -8,7 +8,7 @@ The advantage of using CMake is that CMake will create customized build files fo
 
 Assuming you have a working build environment for C++ set up and `cmake` installed, you can simply generate the project files into another directory. The `.gitignore` file ignores a directory named `build`, so it is recommended to generate the build files there:
 
-```
+```bash
 cmake -B build    # Assuming you are in the OpenFusion source directory
 ```
 
