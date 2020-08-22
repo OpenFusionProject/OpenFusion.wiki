@@ -34,3 +34,13 @@ For example, if I'm at my desktop, a new folder called `OpenFusion` will be crea
 5. `cd` to the `OpenFusion` folder: `cd OpenFusion`.
 
 At this point, you should have a properly initialized Git repository. You can run `git pull` to grab any of the latest changes and then compile the latest changes using `make windows` at any time.
+
+## Protocol Version Selection
+
+OpenFusion supports multiple packet versions (`20100104` and `20100728` at the time of writing). To build with these versions, you can define `PROTOCOL_VERSION`. For example:
+
+```
+make windows PROTOCOL_VERSION=728
+```
+
+Notice that the protocol versions are month and day, without the leading zero. Therefore, `20100104` would be `104`.
