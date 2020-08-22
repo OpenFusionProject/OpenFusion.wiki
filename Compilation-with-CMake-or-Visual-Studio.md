@@ -33,3 +33,13 @@ cmake -B build
 ```
 
 You'll find `OpenFusion.sln` inside the build directory, all ready to go. From there, you should be able to use the Visual Studio solution as if it were a regular C++ project in Visual Studio, more or less.
+
+## Protocol Version Selection
+
+OpenFusion supports multiple packet versions (`20100104` and `20100728` at the time of writing). To build with these versions, you can define `PROTOCOL_VERSION`. For example:
+
+```
+cmake -B build -DPROTOCOL_VERSION=728
+```
+
+Notice that the protocol versions are month and day, without the leading zero. Therefore, `20100104` would be `104`.
