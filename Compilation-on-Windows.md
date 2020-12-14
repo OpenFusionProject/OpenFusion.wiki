@@ -9,7 +9,7 @@ Here's what you should do if you don't know how to get everything working yourse
 3. Update MSYS2 using the command `pacman -Syu`. Type `y` and press enter to confirm the installation.
 It'll probably ask you to close the shell. If your shell closes, reopen it using the same shortcut.
 4. Now that your install of MSYS2 is up to date, you can install `mingw-w64` and its distribution of GCC.
-Run the command `pacman -S base-devel mingw-w64-x86_64-gcc`. 
+Run the command `pacman -S base-devel mingw-w64-x86_64-gcc libsqlite`. 
 The defaults are somewhat heavy, but the safest bet. Press enter to accept the all of the packages  `pacman` has found.
 After that, you'll be asked to confirm the installation. Again, type `y` and press enter. The installation will take a while.
 5. `cd` to your OpenFusion source folder.
