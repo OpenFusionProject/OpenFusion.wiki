@@ -40,9 +40,6 @@
 
 | Command | Description | Implemented? |
 | --- | --- | --- |
-| /chwarp | TODO: Add description | :white_check_mark: |
-| /chnum | TODO: Add description | :white_check_mark: |
-| /chinfo | TODO: Add description | :white_check_mark: |
 | /qinven | Prints quest item list to debug logfile (clientside). | :heavy_check_mark: |
 | /emote | Removed in newer client versions. | :white_check_mark: |
 | /dance | Removed in newer client versions. | :white_check_mark: |
@@ -108,7 +105,10 @@
 | /mute_n_off | Unmute a player by first and last name. | :heavy_check_mark: |
 | /hideui | Hides all UI elements (clientside). | :heavy_check_mark: |
 | /viewcol | Highlight all collision hulls (clientside). | :heavy_check_mark: |
-| /shwarp | TODO: Add description | :white_check_mark: |
+| /chwarp | Manipulates channels. Not applicable to OpenFusion. | :white_check_mark: |
+| /chnum | Manipulates channels. Not applicable to OpenFusion. | :white_check_mark: |
+| /chinfo | Manipulates channels. Not applicable to OpenFusion. | :white_check_mark: |
+| /shwarp | Manipulates shards. Not applicable to OpenFusion. | :white_check_mark: |
 | /viewid | Toggle display of NPC and mob IDs (clientside). | :heavy_check_mark: |
 | /rateF | Adjusts rate at which you receive Fusion Matter. | :white_check_mark: |
 | /rateT | Adjusts rate at which you receive Taros. | :white_check_mark: |
