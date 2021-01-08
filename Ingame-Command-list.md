@@ -51,7 +51,7 @@
 | /bcast | TODO: Add description | :white_check_mark: |
 | /nano_equip | TODO: Add description | :white_check_mark: |
 | /nano_unequip | TODO: Add description | :white_check_mark: |
-| nano_active | TODO: Add description | :white_check_mark: |
+| /nano_active | TODO: Add description | :white_check_mark: |
 | /speed | Sets movement speed to the specified value | :heavy_check_mark: |
 | /jump | TODO: Add description | :white_check_mark: |
 | /warp | TODO: Add description | :white_check_mark: |
