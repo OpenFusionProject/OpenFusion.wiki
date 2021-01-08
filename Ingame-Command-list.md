@@ -27,9 +27,9 @@
 | /unsummonW | Delete permanently summoned NPCs. | 30 |
 | /toggleai | Enable/disable mob AI. | 30 |
 | /flush | Write all gruntwork to file. | 30 |
-| /minfo | show details of the current mission and task. | 30 |
+| /minfo | Show details of the current mission and task. | 30 |
 | /egg | Permanently summon a coco egg. | 30 |
-| /tasks | list all active missions and their respective task ids. | 30 |
+| /tasks | List all active missions and their respective task ids. | 30 |
 | /notify | Toggle receiving a message whenever a player joins the server. | 30 |
 | /players | Output all players on the server to the chat. | 30 |
 | /summonGroup | Summon group NPCs. | 30 |
