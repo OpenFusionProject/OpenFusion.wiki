@@ -3,7 +3,37 @@
 
 | Command | Description | Required Acclevel |
 | --- | --- | --- |
-| /players | Print all players on the server | 30 |
+| /help | list all unlocked server-side commands | 100 |
+| /access | print your access level | 100 |
+| /instance | print or change your current instance | 30 |
+| /mss | edit Monkey Skyway routes | 30 |
+| /npcr | rotate NPCs | 30 |
+| /npci | move NPCs across instances | 30 |
+| /summonW | permanently summon NPCs | 30 |
+| /unsummonW | delete permanently summoned NPCs | 30 |
+| /toggleai | enable/disable mob AI | 30 |
+| /flush | save gruntwork to file | 30 |
+| /level | change your character's level | 50 |
+| /levelx | change your character's level | 50 |
+| /population | check how many players are online | 100 |
+| /refresh | teleport yourself to your current location | 100 |
+| /minfo | show details of the current mission and task. | 30 |
+| /buff | give yourself a buff effect | 50 |
+| /egg | summon a coco egg | 30 |
+| /tasks | list all active missions and their respective task ids. | 30 |
+| /notify | receive a message whenever a player joins the server | 30 |
+| /players | print all players on the server | 30 |
+| /summonGroup | summon group NPCs | 30 |
+| /summonGroupW | permanently summon group NPCs | 30 |
+| /whois | describe nearest NPC | 50 |
+| /lair | get the required mission for the nearest fusion lair | 50 |
+| /hide | hide yourself from the global player map | 100 |
+| /unhide | un-hide yourself from the global player map | 100 |
+| /unwarpable | prevent buddies from warping to you | 100 |
+| /warpable | re-allow buddies to warp to you | 100 |
+| /registerall | register all SCAMPER and MSS destinations | 50 |
+| /unregisterall | clear all SCAMPER and MSS destinations | 50 |
+| /redeem | redeem a code item | 100 |
 
 ## Built-in Commands
 > These commands are parsed clientside, then put into a packet before being sent to the server. For example, /speed sends a ``P_CL2FE_GM_REQ_PC_SET_VALUE`` packet with iSetValueType equal to 6. Some of these built-in commands do not interact with the server at all, such as /viewcol, /hideui and /viewloc.
