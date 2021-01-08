@@ -43,50 +43,50 @@
 | /chwarp | TODO: Add description | :white_check_mark: |
 | /chnum | TODO: Add description | :white_check_mark: |
 | /chinfo | TODO: Add description | :white_check_mark: |
-| /qinven | TODO: Add description | :white_check_mark: |
-| /emote | TODO: Add description | :white_check_mark: |
-| /dance | TODO: Add description | :white_check_mark: |
-| /motd | TODO: Add description | :white_check_mark: |
-| /announce, /bcast | TODO: Add description | :heavy_check_mark: |
-| /nano_equip | TODO: Add description | :heavy_check_mark: |
-| /nano_unequip | TODO: Add description | :heavy_check_mark: |
-| /nano_active | TODO: Add description | :heavy_check_mark: |
-| /speed | Sets movement speed to the specified value | :heavy_check_mark: |
-| /jump | TODO: Add description | :heavy_check_mark: |
-| /warp | TODO: Add description | :heavy_check_mark: |
-| /goto | TODO: Add description | :heavy_check_mark: |
-| /warptopc | TODO: Add description | :heavy_check_mark: |
-| /itemN | TODO: Add description | :heavy_check_mark: |
-| /itemQ | TODO: Add description | :white_check_mark: |
-| /mapwarp | TODO: Add description | :white_check_mark: |
-| /nano | TODO: Add description | :heavy_check_mark: |
-| /nanoArr | TODO: Add description | :heavy_check_mark: |
-| /summon | TODO: Add description | :heavy_check_mark: |
-| /groupsummon | TODO: Add description | :white_check_mark: |
-| /summonshiny | TODO: Add description | :white_check_mark: |
-| /unsummon | TODO: Add description | :heavy_check_mark: |
-| /nanoskill | TODO: Add description | :heavy_check_mark: |
-| /mission | TODO: Add description | :white_check_mark: |
-| /task | TODO: Add description | :white_check_mark: |
-| /unstick_n | TODO: Add description | :heavy_check_mark: |
-| /unstick_i | TODO: Add description | :heavy_check_mark: |
-| /unstick_ui | TODO: Add description | :heavy_check_mark: |
+| /qinven | Prints quest item list to debug logfile (clientside). | :heavy_check_mark: |
+| /emote | Removed in newer client versions. | :white_check_mark: |
+| /dance | Removed in newer client versions. | :white_check_mark: |
+| /motd | Sets the message of the day while the server is running. | :white_check_mark: |
+| /announce, /bcast | Sends a message window to players, which players are selected depends on the announce type. | :heavy_check_mark: |
+| /nano_equip | Equip a nano in slot 0, 1, or 2. | :heavy_check_mark: |
+| /nano_unequip | Unequip a nano in slot 0, 1, or 2. | :heavy_check_mark: |
+| /nano_active | Essentially the same as pressing 1, 2, or 3 on your keyboard to summon a nano. | :heavy_check_mark: |
+| /speed | Sets movement speed to the specified value. | :heavy_check_mark: |
+| /jump | Sets jump height to the specified value. | :heavy_check_mark: |
+| /warp | Warps to the center of the specified map square. | :heavy_check_mark: |
+| /goto | Teleport to more exact coordinates. | :heavy_check_mark: |
+| /warptopc | Warp to a player by ID. | :heavy_check_mark: |
+| /itemN | Give yourself an item. | :heavy_check_mark: |
+| /itemQ | Give yourself a quest item. | :white_check_mark: |
+| /mapwarp | Removed in newer client versions. | :white_check_mark: |
+| /nano | Creates the specified nano number (ex. 2 for Numbuh 2). | :heavy_check_mark: |
+| /nanoArr | Obtains all nanos within a range. | :heavy_check_mark: |
+| /summon | Summons a mob or NPC temporarily. | :heavy_check_mark: |
+| /groupsummon | Summons a group by ID. | :white_check_mark: |
+| /summonshiny | Summons a coco egg by ID. Location is offset randomly. | :white_check_mark: |
+| /unsummon | Unsummons the nearest NPC or mob. | :heavy_check_mark: |
+| /nanoskill | Change the skill set on a specific nano. | :heavy_check_mark: |
+| /mission | Obtain a specific mission by ID. | :white_check_mark: |
+| /task | Obtain a specific task by ID. | :white_check_mark: |
+| /unstick_i | "Unsticks" a player by ID. (teleports them slightly offset from where they were) | :heavy_check_mark: |
+| /unstick_ui | "Unsticks" a player by ID. | :heavy_check_mark: |
+| /unstick_n | "Unsticks" a player by first and last name. | :heavy_check_mark: |
 | /locate_i | Locates a player by ID. | :heavy_check_mark: |
 | /locate_ui | Locates a player by UID. | :heavy_check_mark: |
 | /locate_n | Locates a player by first and last name. | :heavy_check_mark: |
-| /teleport2me_n | TODO: Add description | :heavy_check_mark: |
-| /teleport2me_i | TODO: Add description | :heavy_check_mark: |
-| /teleport2me_ui | TODO: Add description | :heavy_check_mark: |
-| /teleportXYZ_i | TODO: Add description | :heavy_check_mark: |
-| /teleportXYZ_ui | TODO: Add description | :heavy_check_mark: |
-| /teleportXYZ_n | TODO: Add description | :heavy_check_mark: |
-| /teleportMapXYZ_i | TODO: Add description | :heavy_check_mark: |
-| /teleportMapXYZ_n | TODO: Add description | :heavy_check_mark: |
-| /teleportMapXYZ_ui | TODO: Add description | :heavy_check_mark: |
-| /teleport_i_i | TODO: Add description | :heavy_check_mark: |
-| /teleport_ui_ui | TODO: Add description | :heavy_check_mark: |
-| /teleport_i_n | TODO: Add description | :heavy_check_mark: |
-| /teleport_n_n | TODO: Add description | :heavy_check_mark: |
+| /teleport2me_n | Teleports a player with the specified first and last name to you. | :heavy_check_mark: |
+| /teleport2me_i | Teleports a player with the specified ID to you. | :heavy_check_mark: |
+| /teleport2me_ui | Teleports a player with the specified UID to you. | :heavy_check_mark: |
+| /teleportXYZ_i | Teleports a player with the specified ID to the specified coordinates. | :heavy_check_mark: |
+| /teleportXYZ_ui | Teleports a player with the specified UID to the specified coordinates. | :heavy_check_mark: |
+| /teleportXYZ_n | Teleports a player with the specified first and last name to the specified coordinates. | :heavy_check_mark: |
+| /teleportMapXYZ_i | TODO: Add description | :white_check_mark: |
+| /teleportMapXYZ_n | TODO: Add description | :white_check_mark: |
+| /teleportMapXYZ_ui | TODO: Add description | :white_check_mark: |
+| /teleport_i_i | Teleports a player with a specified ID to another with a specified ID. | :heavy_check_mark: |
+| /teleport_ui_ui | Teleports a player with a specified UID to another with a specified UID. | :heavy_check_mark: |
+| /teleport_i_n | Teleports a player with a specified ID to another with a first and last name. | :heavy_check_mark: |
+| /teleport_n_n | Teleports a player with a specified first/last name to another with a specified first/last name. | :heavy_check_mark: |
 | /kick_i | Kick a player by ID. | :heavy_check_mark: |
 | /kick_ui | Kick a player by UID. | :heavy_check_mark: |
 | /kick_n | Kick a player by first and last name. | :heavy_check_mark: |
@@ -97,8 +97,8 @@
 | /batteryN | Modifies the amount of Nano Potions that you have. | :heavy_check_mark: |
 | /fusionmatter | Modifies the amount of Fusion Matter that you have. | :heavy_check_mark: |
 | /taros | Modifies the amount of Taros that you have. | :heavy_check_mark: |
-| /gmmarker | TODO: Add description | :heavy_check_mark: |
-| /equipitem | TODO: Add description | :white_check_mark: |
+| /gmmarker | Toggles the display of a GM particle above your character's head, and enables PVP. | :heavy_check_mark: |
+| /equipitem | Equips the item in the specified inventory slot to the specified equip slot. | :heavy_check_mark: |
 | /viewloc | Toggles display of coordinates and other attributes (clientside). | :heavy_check_mark: |
 | /mute_i_on | Mute a player by ID. | :heavy_check_mark: |
 | /mute_i_off | Unmute a player by ID. | :heavy_check_mark: |
@@ -109,7 +109,7 @@
 | /hideui | Hides all UI elements (clientside). | :heavy_check_mark: |
 | /viewcol | Highlight all collision hulls (clientside). | :heavy_check_mark: |
 | /shwarp | TODO: Add description | :white_check_mark: |
-| /viewid | TODO: Add description | :white_check_mark: |
+| /viewid | Toggle display of NPC and mob IDs (clientside). | :white_check_mark: |
 | /rateF | Adjusts rate at which you receive Fusion Matter. | :white_check_mark: |
 | /rateT | Adjusts rate at which you receive Taros. | :white_check_mark: |
 | /tasklog | Prints all active tasks to debug logfile (clientside). | :heavy_check_mark: |
