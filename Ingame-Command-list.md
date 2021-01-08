@@ -79,7 +79,7 @@
 | /teleportXYZ_n | Teleports a player with the specified first and last name to the specified coordinates. | :heavy_check_mark: |
 | /teleportMapXYZ_i | Teleports a player with the specified ID to the specified coordinates and instance. | :heavy_check_mark: |
 | /teleportMapXYZ_ui | Teleports a player with the specified UID to the specified coordinates and instance. | :heavy_check_mark: |
-| /teleportMapXYZ_n | Teleports a player with the specified first/last name to the specified coordinates and instance. |
+| /teleportMapXYZ_n | Teleports a player with the specified first/last name to the specified coordinates and instance. | :heavy_check_mark: |
 | /teleport_i_i | Teleports a player with a specified ID to another with a specified ID. | :heavy_check_mark: |
 | /teleport_ui_ui | Teleports a player with a specified UID to another with a specified UID. | :heavy_check_mark: |
 | /teleport_i_n | Teleports a player with a specified ID to another with a first and last name. | :heavy_check_mark: |
