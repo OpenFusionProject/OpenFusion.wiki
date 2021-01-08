@@ -109,7 +109,7 @@
 | /hideui | Hides all UI elements (clientside). | :heavy_check_mark: |
 | /viewcol | Highlight all collision hulls (clientside). | :heavy_check_mark: |
 | /shwarp | TODO: Add description | :white_check_mark: |
-| /viewid | Toggle display of NPC and mob IDs (clientside). | :white_check_mark: |
+| /viewid | Toggle display of NPC and mob IDs (clientside). | :heavy_check_mark: |
 | /rateF | Adjusts rate at which you receive Fusion Matter. | :white_check_mark: |
 | /rateT | Adjusts rate at which you receive Taros. | :white_check_mark: |
 | /tasklog | Prints all active tasks to debug logfile (clientside). | :heavy_check_mark: |
