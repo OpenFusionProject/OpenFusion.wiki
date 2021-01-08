@@ -69,7 +69,7 @@
 | /mission | Obtain a specific mission by ID. | :white_check_mark: |
 | /task | Obtain a specific task by ID. | :white_check_mark: |
 | /unstick_i | "Unsticks" a player by ID. (teleports them slightly offset from where they were) | :heavy_check_mark: |
-| /unstick_ui | "Unsticks" a player by ID. | :heavy_check_mark: |
+| /unstick_ui | "Unsticks" a player by UID. | :heavy_check_mark: |
 | /unstick_n | "Unsticks" a player by first and last name. | :heavy_check_mark: |
 | /locate_i | Locates a player by ID. | :heavy_check_mark: |
 | /locate_ui | Locates a player by UID. | :heavy_check_mark: |
