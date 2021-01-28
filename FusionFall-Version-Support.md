@@ -2,8 +2,6 @@
 
 | Game Version  | Compatible? (Details) |
 | ------------- | ------------- |
-| beta-20090513 | :x: |
-| beta-20090613 | :x: |
 | beta-20100104 | :heavy_check_mark: (Full - ``PROTOCOL_VERSION=104``) |
 | beta-20100119 | :white_check_mark: (Partial - ``PROTOCOL_VERSION=728``) |
 | beta-20100207 | :white_check_mark: (Partial - ``PROTOCOL_VERSION=728``) |
