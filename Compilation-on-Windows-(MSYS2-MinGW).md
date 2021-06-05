@@ -30,14 +30,14 @@ You can use Git for Windows if you'd like. Simply skip to step 3 on a "Git Bash"
 2. After Git is done installing, you should be able to run the command `git` and have it give you a long list of commands you can run. Confirm that it works.
 3. `cd` to the folder you want to clone the project to. Git will clone the repository to a new folder, so just `cd` to where you want that folder to be made.
 For example, if I'm at my desktop, a new folder called `OpenFusion` will be created with the source files in it.
-4. Clone the repository. Use the command `git clone https://github.com/OpenFusionProject/OpenFusion.git` to clone the repository, or the proper URL to the repository you'd like to clone.
+4. Clone the repository. Use the command `git clone --recurse-submodules https://github.com/OpenFusionProject/OpenFusion.git` to clone the upstream OpenFusion repository - or, if you have a personal fork, you can clone that using the full URL.
 5. `cd` to the `OpenFusion` folder: `cd OpenFusion`.
 
 At this point, you should have a properly initialized Git repository. You can run `git pull` to grab any of the latest changes and then compile the latest changes using `make windows` at any time.
 
 ## Protocol Version Selection
 
-OpenFusion supports multiple packet versions (`20100104` and `20100728` at the time of writing). To build with these versions, you can define `PROTOCOL_VERSION`. For example:
+OpenFusion supports multiple packet versions (`20100104`, `20100728`, and `20111013` at the time of writing). To build with these versions, you can define `PROTOCOL_VERSION`. For example:
 
 ```
 make windows PROTOCOL_VERSION=728
