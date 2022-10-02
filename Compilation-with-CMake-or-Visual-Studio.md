@@ -45,7 +45,7 @@ You'll find the output binary in the `bin` directory. Run it like so:
 ```
 .\bin\winfusion.exe
 ```
-> For posix environments (non-windows), the binary will be named `fusion`
+> For unix environments (non-windows), the binary will be named `fusion`
 
 ## Protocol Version Selection
 
