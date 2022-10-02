@@ -40,11 +40,12 @@ Additionally, you can compile the project straight from the command line using c
 cmake --build build
 ```
 
-You'll find the output binaries in the `bin` directory. Run them like so:
+You'll find the output binary in the `bin` directory. Run it like so:
 
 ```
 .\bin\winfusion.exe
 ```
+> For posix environments (non-windows), the binary will be named `fusion`
 
 ## Protocol Version Selection
 
