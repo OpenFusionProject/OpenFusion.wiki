@@ -27,11 +27,11 @@ Once you have Bottles installed, you can proceed with setting up a bottle for Op
 
 1. Hit the + button to create a new bottle. Name it OpenFusion and make it a Gaming environment.
 2. Open the bottle, click on Dependencies and click on `allfonts` to install that dependency.
-3. In Details & Utilities, click on the three dots button on the top right and click Browse Files. This will open the bottle's Wine prefix in your desktop environment's file manager. The path will be something like `~/.var/app/com.usebottles.bottles/data/bottles/bottles/OpenFusion/drive_c/users/$USER/OpenFusionClient/`
+3. In that bottle's Details view (its primary view), click on the three dots button on the top right and click Browse Files. This will open the bottle's Wine prefix in your desktop environment's file manager. The path will be something like `~/.var/app/com.usebottles.bottles/data/bottles/bottles/OpenFusion/drive_c/users/$USER/OpenFusionClient/`
 4. Download and extract [the latest zip of the client](https://github.com/OpenFusionProject/OpenFusion/releases/latest) into `users/$USER/`.
 5. From the `utils` folder in the extracted `OpenFusionClient` folder, copy the `WebPlayer` folder into `users/$USER/AppData/LocalLow/Unity` in the bottle's prefix. You might need to manually create the `Unity` folder.
-6. At this point, if Bottles hasn't already detected the `OpenFusionClient.exe` you've extracted into the bottle, you can manually add it by clicking the + button in the Programs menu.
-7. There should now be an OpenFusionClient entry. Click on the three dots button, click Change Launch Options, copy `--no-sandbox --disable-gpu` into Command Arguments and hit Save.
+6. At this point, if Bottles hasn't already detected the `OpenFusionClient.exe` you've extracted into the bottle, you can manually add it by clicking the Add Shortcuts... button in the Programs section of the Details view.
+7. There should now be an OpenFusionClient entry. Click on the three dots on the right side of the entry, click Change Launch Options, copy `--no-sandbox --disable-gpu` into Command Arguments and hit Save.
 8. You should now be able to run that entry and the game should work without issue.
 
 DXVK is already set up in Bottles by default, so you don't have to worry about that.
@@ -42,7 +42,7 @@ Optionally, if your in-game mouse sensitivity is too high:
 
 1. Go back into the top-level view in Bottles, click on the Hamburger menu in the top right, an select Preferences.
 2. In the Runners tab, install the latest version of GE Wine.
-3. Go back into your OpenFusion bottle, and in Preferences, under System, expand Runner Components and change your runner to your version of `wine-ge`.
+3. Go back into your OpenFusion bottle, and in Settings, under Components, change your Runner to your version of `wine-ge`.
 
 Wine-ge supports raw input, which should prevent unwanted mouse acceleration.
 
@@ -64,7 +64,7 @@ sudo flatpak install com.valvesoftware.Steam.Utility.gamescope
 ```
 
 2. Restart Bottles
-3. In your bottle's Preferences, under System, enable Gamescope and configure it to upscale a Game Resolution of 1920x1080 to a Window Resolution of 2560x1440 or whichever resolution you want.
+3. In your bottle's Settings, under Display, enable Gamescope and configure it to upscale a Game Resolution of 1920x1080 to a Window Resolution of 2560x1440 or whichever resolution you want.
 4. Now the game will always start in fullscreen.
 5. The only awkward part is that you will now always have to press the in-game fullscreen button to get it to upscale from 1080p instead of from the default Window size of 720p.
 6. You can disable this at any time by disabling Gamescope for your bottle.
@@ -80,7 +80,7 @@ sudo flatpak install org.freedesktop.Platform.VulkanLayer.MangoHud
 ```
 
 2. Restart Bottles
-3. In your bottle's Preferences, at the bottom, enable Monitor Performance.
+3. In your bottle's Settings, in the Performance section, enable Monitor Performance.
 4. You can disable this at any point and re-launch the game.
 
 On most Windows systems the game runs poorly, usually below 60 FPS, but we've observed it running really well on some high-end Linux systems.
