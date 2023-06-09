@@ -41,9 +41,9 @@
 | Command | Description | Implemented? |
 | --- | --- | --- |
 | /qinven | Prints quest item list to debug logfile (clientside). | :heavy_check_mark: |
-| /emote | Removed in newer client versions. | :white_check_mark: |
-| /dance | Removed in newer client versions. | :white_check_mark: |
-| /motd | Sets the message of the day while the server is running. | :white_check_mark: |
+| /emote | Removed in newer client versions. | :x: |
+| /dance | Removed in newer client versions. | :x: |
+| /motd | Sets the message of the day while the server is running. | :x: |
 | /announce, /bcast | Sends a message window to players, which players are selected depends on the announce type. | :heavy_check_mark: |
 | /nano_equip | Equip a nano in slot 0, 1, or 2. | :heavy_check_mark: |
 | /nano_unequip | Unequip a nano in slot 0, 1, or 2. | :heavy_check_mark: |
@@ -54,17 +54,17 @@
 | /goto | Teleport to more exact coordinates. | :heavy_check_mark: |
 | /warptopc | Warp to a player by ID. | :heavy_check_mark: |
 | /itemN | Give yourself an item. | :heavy_check_mark: |
-| /itemQ | Give yourself a quest item. | :white_check_mark: |
-| /mapwarp | Removed in newer client versions. | :white_check_mark: |
+| /itemQ | Give yourself a quest item. | :x: |
+| /mapwarp | Removed in newer client versions. | :x: |
 | /nano | Creates the specified nano number (ex. 2 for Numbuh 2). | :heavy_check_mark: |
 | /nanoArr | Obtains all nanos within a range. | :heavy_check_mark: |
 | /summon | Summons a mob or NPC temporarily. | :heavy_check_mark: |
-| /groupsummon | Summons a group by ID. | :white_check_mark: |
-| /summonshiny | Summons a coco egg by ID. Location is offset randomly. | :white_check_mark: |
+| /groupsummon | Summons a group by ID. | :x: |
+| /summonshiny | Summons a coco egg by ID. Location is offset randomly. | :x: |
 | /unsummon | Unsummons the nearest NPC or mob. | :heavy_check_mark: |
 | /nanoskill | Change the skill set on a specific nano. | :heavy_check_mark: |
-| /mission | Obtain a specific mission by ID. | :white_check_mark: |
-| /task | Obtain a specific task by ID. | :white_check_mark: |
+| /mission | Obtain a specific mission by ID. | :x: |
+| /task | Obtain a specific task by ID. | :x: |
 | /unstick_i | "Unsticks" a player by ID. (teleports them slightly offset from where they were) | :heavy_check_mark: |
 | /unstick_ui | "Unsticks" a player by UID. | :heavy_check_mark: |
 | /unstick_n | "Unsticks" a player by first and last name. | :heavy_check_mark: |
@@ -105,13 +105,13 @@
 | /mute_n_off | Unmute a player by first and last name. | :heavy_check_mark: |
 | /hideui | Hides all UI elements (clientside). | :heavy_check_mark: |
 | /viewcol | Highlight all collision hulls (clientside). | :heavy_check_mark: |
-| /chwarp | Manipulates channels. Not applicable to OpenFusion. | :white_check_mark: |
-| /chnum | Manipulates channels. Not applicable to OpenFusion. | :white_check_mark: |
-| /chinfo | Manipulates channels. Not applicable to OpenFusion. | :white_check_mark: |
-| /shwarp | Manipulates shards. Not applicable to OpenFusion. | :white_check_mark: |
+| /chwarp | Manipulates channels. Not applicable to OpenFusion. | :x: |
+| /chnum | Manipulates channels. Not applicable to OpenFusion. | :x: |
+| /chinfo | Manipulates channels. Not applicable to OpenFusion. | :x: |
+| /shwarp | Manipulates shards. Not applicable to OpenFusion. | :x: |
 | /viewid | Toggle display of NPC and mob IDs (clientside). | :heavy_check_mark: |
-| /rateF | Adjusts rate at which you receive Fusion Matter. | :white_check_mark: |
-| /rateT | Adjusts rate at which you receive Taros. | :white_check_mark: |
+| /rateF | Adjusts rate at which you receive Fusion Matter. | :x: |
+| /rateT | Adjusts rate at which you receive Taros. | :x: |
 | /tasklog | Prints all active tasks to debug logfile (clientside). | :heavy_check_mark: |
-| /cashmall | Opens an unfinished microtransaction store interface (clientside). | :white_check_mark: |
-| /Store | Opens an unfinished auction house/player shop interface (clientside). | :white_check_mark: |
+| /cashmall | Opens an unfinished microtransaction store interface (clientside). | :x: |
+| /Store | Opens an unfinished auction house/player shop interface (clientside). | :x: |
