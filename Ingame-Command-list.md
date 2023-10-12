@@ -1,5 +1,5 @@
 ## Custom Commands
-> Custom commands are parsed and handled by the OpenFusion server. When a chat message is received that starts with the command prefix (default: `/`), instead of sending that chat to other players the server intercepts the message. Account levels are separate from the normal player level, and determine which commands they have access to - a lower number being more permissive.
+Custom commands are parsed and handled by the OpenFusion server. When a chat message is received that starts with the command prefix (default: `/`), instead of sending that chat to other players the server intercepts the message. Account levels are separate from the normal player level, and determine which commands they have access to - a lower number being more permissive.
 
 | Command | Description | Required Acclevel |
 | --- | --- | --- |
@@ -8,7 +8,7 @@
 | /hide | Hide yourself from the global player map. | 100 |
 | /unhide | Un-hide yourself from the global player map. | 100 |
 | /population | Check how many players are online. | 100 |
-| /redeem | Redeem a code item. | 100 |
+| /redeem | Redeem a code item. A list is available on the [FusionFall Wiki](https://fusionfall.fandom.com/wiki/Code). | 100 |
 | /refresh | Teleport yourself to your current location. | 100 |
 | /unwarpable | Prevent buddies from warping to you. | 100 |
 | /warpable | Re-allow buddies to warp to you. | 100 |
@@ -36,7 +36,7 @@
 | /summonGroupW | Permanently summon group NPCs. | 30 |
 
 ## Built-in Commands
-> These commands are parsed clientside, then put into a packet before being sent to the server. For example, /speed sends a ``P_CL2FE_GM_REQ_PC_SET_VALUE`` packet with iSetValueType equal to 6. Some of these built-in commands do not interact with the server at all, such as /viewcol, /hideui and /viewloc. Also note that ID and UID are one in the same in OpenFusion.
+These commands are parsed clientside, then put into a packet before being sent to the server. For example, /speed sends a ``P_CL2FE_GM_REQ_PC_SET_VALUE`` packet with iSetValueType equal to 6. Some of these built-in commands do not interact with the server at all, such as /viewcol, /hideui and /viewloc. Also note that ID and UID are one in the same in OpenFusion.
 
 | Command | Description | Implemented? |
 | --- | --- | --- |
@@ -48,12 +48,12 @@
 | /nano_equip | Equip a nano in slot 0, 1, or 2. | :heavy_check_mark: |
 | /nano_unequip | Unequip a nano in slot 0, 1, or 2. | :heavy_check_mark: |
 | /nano_active | Essentially the same as pressing 1, 2, or 3 on your keyboard to summon a nano. | :heavy_check_mark: |
-| /speed | Sets movement speed to the specified value. | :heavy_check_mark: |
-| /jump | Sets jump height to the specified value. | :heavy_check_mark: |
-| /warp | Warps to the center of the specified map square. | :heavy_check_mark: |
-| /goto | Teleport to more exact coordinates. | :heavy_check_mark: |
+| /speed | Sets movement speed to the specified value. A speed of around 2400 or 3000 is nice. | :heavy_check_mark: |
+| /jump | Sets jump height to the specified value. A height of about 50 will send you soaring. | :heavy_check_mark: |
+| /warp | Warps to the center of the specified map square. [This map](https://github.com/OpenFusionProject/OpenFusion/blob/master/res/dong_number_map.png) (credit to Danny O) is useful for finding the coordinates. | :heavy_check_mark: |
+| /goto | Teleport to more exact coordinates. Useful for getting in IZs or fusion lairs. | :heavy_check_mark: |
 | /warptopc | Warp to a player by ID. | :heavy_check_mark: |
-| /itemN | Give yourself an item. | :heavy_check_mark: |
+| /itemN | Give yourself an item. Refer to [this spreadsheet](https://docs.google.com/spreadsheets/d/1mpoJ9iTHl_xLI4wQ_9UvIDYNcsDYscdkyaGizs43TCg/) for the IDs. | :heavy_check_mark: |
 | /itemQ | Give yourself a quest item. | :x: |
 | /mapwarp | Removed in newer client versions. | :x: |
 | /nano | Creates the specified nano number (ex. 2 for Numbuh 2). | :heavy_check_mark: |
