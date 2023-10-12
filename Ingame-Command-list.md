@@ -36,7 +36,7 @@ Custom commands are parsed and handled by the OpenFusion server. When a chat mes
 | /summonGroupW | Permanently summon group NPCs. | 30 |
 
 ## Built-in Commands
-These commands are parsed clientside, then put into a packet before being sent to the server. For example, /speed sends a ``P_CL2FE_GM_REQ_PC_SET_VALUE`` packet with iSetValueType equal to 6. Some of these built-in commands do not interact with the server at all, such as /viewcol, /hideui and /viewloc. Also note that ID and UID are one in the same in OpenFusion.
+These commands are parsed clientside, then put into a packet before being sent to the server. For example, `/speed` sends a `P_CL2FE_GM_REQ_PC_SET_VALUE` packet with `iSetValueType` equal to 6. Some of these built-in commands do not interact with the server at all, such as `/viewcol`, `/hideui` and `/viewloc`. Also note that ID and UID are one in the same in OpenFusion.
 
 | Command | Description | Implemented? |
 | --- | --- | --- |
