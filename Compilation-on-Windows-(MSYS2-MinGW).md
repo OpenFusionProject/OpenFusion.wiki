@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> Documentation for OpenFusion has moved to our website, [openfusion.dev](https://openfusion.dev/). The following article is for archival only and may contain out of date information.
+
 ## The basic thing
 
 OpenFusion includes a Makefile for easy compilation. On most Linux distributions and other Unix/Unix-like operating systems, the system will either include the `make` command or make it easy to install build tools which include the `make` command. As Windows doesn't come with these tools, we'll be using MSYS2 to build.
