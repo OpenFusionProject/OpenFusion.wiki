@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> Documentation for OpenFusion has moved to our website, [openfusion.dev](https://openfusion.dev/). The following article is for archival only and may contain out of date information.
+
 To compile OpenFusion on Windows using Visual Studio, you first need to grab SQLite. One of the easier ways to do this is using [vcpkg](https://github.com/microsoft/vcpkg). This guide will detail how to install vcpkg, then use it to install SQLite, and finally integrate everything into VS.
 
 ## Getting vcpkg
