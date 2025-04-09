@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> Documentation for OpenFusion has moved to our website, [openfusion.dev](https://openfusion.dev/). The following article is for archival only and may contain out of date information.
+
 Recent versions of the OpenFusion server contain two built-in process sandboxes; one for Linux and one for OpenBSD. These do not normally affect the behavior of the server, but they fortify it so that any attempts to exploit any security issues in the server's packet handlers will simply crash the server process instead of potentially allowing the attacker to take control of the machine the server process is being hosted on.
 
 ### OpenBSD
