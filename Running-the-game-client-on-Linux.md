@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> Documentation for OpenFusion has moved to our website, [openfusion.dev](https://openfusion.dev/). The following article is for archival only and may contain out of date information.
+
 While the OpenFusion server supports both Windows and Linux (and other Unix-like systems), the game client natively supports only Windows because of the NPAPI Unity Web Player plugin needed to run the game.
 Nevertheless, the client runs very well in Wine if configured properly.
 
