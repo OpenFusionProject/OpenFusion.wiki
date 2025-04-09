@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> Documentation for OpenFusion has moved to our website, [openfusion.dev](https://openfusion.dev/). The following article is for archival only and may contain out of date information.
+
 ## Introduction
 
 OpenFusion comes with a regular Makefile and also a CMakeLists file. This allows the user to choose what they want to use to compile. In general, the Makefile will always work out of the box, whereas the CMakeLists file may not work for a few commits if a large change is made to the codebase's file structure.
